@@ -161,3 +161,10 @@ h2{margin:0;font-size:44px;line-height:1.1;font-weight:700;letter-spacing:-.02em
   .tag::before{margin-left:0}
 }
 
+
+/* Ritmo compacto entre secciones */
+.hero .wrap{padding-top:44px;padding-bottom:48px}
+.band-c .wrap,.tiers .wrap{padding-top:56px;padding-bottom:56px;gap:32px}
+.about .wrap,.proof .wrap{padding-top:56px;padding-bottom:56px}
+.page{padding-top:48px;padding-bottom:56px}
+@media (max-width:860px){.hero .wrap{padding-top:32px;padding-bottom:40px}.band-c .wrap,.tiers .wrap{padding-top:40px;padding-bottom:40px;gap:24px}.about .wrap,.proof .wrap{padding-top:40px;padding-bottom:40px}.page{padding-top:32px;padding-bottom:40px}}
